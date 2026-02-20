@@ -8,5 +8,5 @@ public class P {
 
     public Object msg = "welcome to the api index";
     public Object name = "index end point";
-    public Object data = "Nikhil";
+    public Object data = "Maggie";
 }

@@ -20,11 +20,6 @@ public class Index {
     @Autowired
     private AuthService authService;
 
-    @GetMapping("/")
-    public P m() {
-        return p;
-    }
-
     @PostMapping("/api/auth/login")
     public AuthResponse login(@RequestBody AuthRequest authRequest) {
         return authService.login(authRequest);
